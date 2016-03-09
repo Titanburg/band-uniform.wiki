@@ -1,6 +1,6 @@
-Stories Planned: 14
-Stories Completed: 4 + 3 that were halfway finished
-Sprint Success: 33%
+Stories Planned: 14  
+Stories Completed: 4 + 3 that were halfway finished  
+Sprint Success: 33%  
 
 ## What went well:
 - Working demo
