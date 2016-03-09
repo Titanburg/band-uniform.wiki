@@ -36,7 +36,7 @@ The majority of the backlog is at the discretion of each individual.  We did, ho
 Net Total Expected Hours = 48 hours
 
 ## Added to Sprint Backlog
-[Stakeholder] [Priority-Time Estimate] [Story]  
+[Stakeholder] [Priority-Time Estimate] [Story] [Assignee]  
 DEV-5 M-8 Research Android Studio [group]  
 DEV-6 M-2 Instrument Model  
 ADMIN-6 S-6 User View  
