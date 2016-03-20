@@ -171,6 +171,19 @@ Acceptance Criterion:
 1. “Hello World!”
 2. Any additional feature
 
+## ID: USE_11
+
+Category: Nonfunctional
+Title: User Interface
+Priority: Must
+Estimate: 4 hrs
+
+Story: As a user, I want the web application to have an intuitive user interface for my ease of use.
+
+Acceptance Criterion:
+1. Should render correctly
+2. Gives failure message if page cannot load
+
 -------------------------------------------------------------------------------------------------------------------
 ## ID: ADMIN_1
 
