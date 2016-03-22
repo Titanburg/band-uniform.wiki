@@ -32,6 +32,7 @@
 4. Database
 5. Research Android Studio
 6. Instrument model
+7. Test User Interface
 
 
 ---------------------------------------------------------------------------------------------------
@@ -415,3 +416,15 @@ Story: As a developer, I want a clear description of the instrument model so tha
 Acceptance Criterion: 
 1. Required uniform for instrument
 2. Input validation
+
+## ID: DEV_7
+
+Category: Functional
+Title: Test User Interface
+Priority: Must
+Estimate: 16 hours
+
+Story: As a developer, I want to test the user interface to ensure a positive experience.
+
+Acceptance Criterion
+1. Test UI with no errors on routes
