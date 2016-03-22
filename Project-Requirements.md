@@ -428,3 +428,15 @@ Story: As a developer, I want to test the user interface to ensure a positive ex
 
 Acceptance Criterion
 1. Test UI with no errors on routes
+
+## ID: DEV_8
+
+Category: Functional
+Title: Modularize Routes
+Priority: Should
+Estimate: 4 hours
+
+Story: As a developer, I want to modularize the routes to improve efficiency and to handle bad requests.
+
+Acceptance Criterion
+1. Routes act as parameters
