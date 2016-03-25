@@ -33,7 +33,8 @@
 5. Research Android Studio
 6. Instrument model
 7. Test User Interface
-8. Uniforms
+8. Modularize Routes
+9. Uniforms
 
 
 ---------------------------------------------------------------------------------------------------
@@ -441,3 +442,19 @@ Story: As a developer, I want to modularize the routes to improve efficiency and
 
 Acceptance Criterion
 1. Routes act as parameters
+
+## ID: DEV_9
+
+Category: Functional
+Title: Uniforms
+Priority: Must
+Estimate: 8 hours
+
+Story: As a developer I want access to a database of uniforms to manipulate.
+
+Acceptance Criteria
+1.Table for available uniforms
+2. Table for member/uniform pairing
+3. Table for band members
+4. Model for uniforms
+5. Use prepared statements
