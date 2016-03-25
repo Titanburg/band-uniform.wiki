@@ -46,5 +46,5 @@ ADMIN-9 S-6 Seed Database
 ADMIN-10 M-4 Administrator User CRUD  
 USER-8 M-16 Android APP  
 USER-9 S-2 User View  
-USER-10 S-8 Build basic APP [group]
+USER-10 S-8 Build basic APP [group]  
 USER-11 M-4 User Interface
