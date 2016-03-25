@@ -33,6 +33,7 @@
 5. Research Android Studio
 6. Instrument model
 7. Test User Interface
+8. Uniforms
 
 
 ---------------------------------------------------------------------------------------------------
