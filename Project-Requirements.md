@@ -34,7 +34,8 @@
 6. Instrument model
 7. Test User Interface
 8. Modularize Routes
-
+9. Routes & Messages
+
 ---------------------------------------------------------------------------------------------------
 ## ID: USE_1
 
@@ -440,3 +441,16 @@ Story: As a developer, I want to modularize the routes to improve efficiency and
 
 Acceptance Criterion
 1. Routes act as parameters
+
+## ID: DEV_9
+
+Category: Nonfunctional
+Title: Routes & Messages
+Priority: Should
+Estimate: 4 hours
+
+Story: As a developer, I want to improve the routes and messages to make the application more efficient.
+
+Acceptance Criteria
+1.  Improve routes
+2.  Retain message delivery
