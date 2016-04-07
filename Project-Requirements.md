@@ -26,7 +26,7 @@
 8. Uniform access to uniforms
 9. Seed database
 10. Administrator user CRUD
-
+  
 ### Developer
 1. Development stack
 2. API
@@ -475,22 +475,22 @@ Acceptance Criteria
 1.  Improve routes
 2.  Retain message delivery
 
-## ID: DEV_10
-
-Category: Functional
-Title: Validation
-Priority: Must
-Estimate: 8 hours
-
-Story: As a developer, I want to validate all user input in order to prevent errors and improve security.
-
-Acceptance Criteria
+## ID: DEV_10  
+  
+Category: Functional  
+Title: Validation  
+Priority: Must  
+Estimate: 8 hours  
+  
+Story: As a developer, I want to validate all user input in order to prevent errors and improve security.  
+  
+Acceptance Criteria  
 1. Login 
-2. Signup
-3. Instruments
-4. Maintenance request
-5. Uniforms
-6. Users
+2. Signup  
+3. Instruments  
+4. Maintenance request  
+5. Uniforms  
+6. Users  
 
 ## ID: DEV_11
 
