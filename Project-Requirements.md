@@ -38,7 +38,8 @@
 8. Modularize Routes
 9. Routes & Messages
 10. Validation
-11. Testing
+11. Testing  
+12. Security  
 
 ---------------------------------------------------------------------------------------------------
 ## ID: USE_1
@@ -507,3 +508,16 @@ Acceptance Criteria:
 3. CRUD Maintenance Requests  
 4. CRUD Uniforms  
 5. CRUD Users  
+
+## ID: DEV_12
+
+Category: Nonfunctional  
+Title: Security  
+Priority: Could  
+Estimate: 1 Hour  
+
+Story: As a developer, I want to use industry standard security to prevent problems with the application.  
+
+Acceptance Criteria:  
+1. Administrator verification  
+2. Email security  
