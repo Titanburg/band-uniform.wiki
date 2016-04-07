@@ -39,7 +39,6 @@
 9. Routes & Messages
 10. Validation
 11. Testing  
-12. Security  
 
 ---------------------------------------------------------------------------------------------------
 ## ID: USE_1
@@ -346,130 +345,130 @@ Acceptance Criterion:
   
   
 -----------------------------------------------------------------------------------------------------------------------
-## ID: DEV_1
-
-Category: Nonfunctional
-Title: Development Stack
-Priority: M
-Estimate: 2hrs
-
+## ID: DEV_1  
+  
+Category: Nonfunctional  
+Title: Development Stack  
+Priority: M  
+Estimate: 2 hrs  
+  
 Story: As a developer, I need a development stack to create the applications. Stack will include of Node.js, PostgreSQL, 
-Angular, and Android Studio.
-
-Acceptance Criterion: 
-1. Create package.
-2. Configure PostgreSQL
-3. ReadMe for installation.
-
-## ID: DEV_2
-
-Category: Nonfunctional
-Title: API
-Priority: M
-Estimate: 16hrs
-
-Story: As a developer, I need a RESTful API between the web application and android application.
-
-Acceptance Criterion: 
-1. Validate information sent.
-2. Check and deal with SQL injection. 
-3. Failure message for validation.
-4. Confirmation that information was received/updated.
-5. Failure message for failed request/response.
-
-## ID: DEV_3
-
-Category: Nonfunctional
-Title: Accounts
-Priority: M
-Estimate: 4hrs
-
-Story: As a developer, I need user and admin level accounts to determine level of access.
-
-Acceptance Criterion: 
-1. Account should have username/password.
-2. Model for user accounts.
-
-## ID: DEV_4
-
-Category: Nonfunctional
-Title: Database
-Priority: S
-Estimate: 8hrs
-
-Story: As a developer, I want access to a database of uniforms to manipulate. 
-
-Acceptance Criterion: 
-1. Table for available uniforms.
-2. Table for member/uniform pairing
-3. Table of band members.
-4. Model for uniforms.
-5. Use prepared statements.
-
-## ID: DEV_5
-
-Category: Nonfunctional
-Title: Research Android Studio
-Priority: M
-Estimate: 8hrs
-
-Story: As a developer, I want to understand how Android Studio works so I can build an APP.
-
-Acceptance Criterion: 
-1. Read
-2. Install
-3. Build
-
-## ID: DEV_6
-
-Category: Nonfunctional
-Title: Instrument Model
-Priority: M
-Estimate: 2hrs
-
-Story: As a developer, I want a clear description of the instrument model so that we can determine what pieces of the uniform are required for each memeber.
-
-Acceptance Criterion: 
-1. Required uniform for instrument
-2. Input validation
-
-## ID: DEV_7
-
-Category: Functional
-Title: Test User Interface
-Priority: Must
-Estimate: 16 hours
-
-Story: As a developer, I want to test the user interface to ensure a positive experience.
-
-Acceptance Criterion
-1. Test UI with no errors on routes
-
-## ID: DEV_8
-
-Category: Functional
-Title: Modularize Routes
-Priority: Should
-Estimate: 4 hours
-
-Story: As a developer, I want to modularize the routes to improve efficiency and to handle bad requests.
-
-Acceptance Criterion
-1. Routes act as parameters
-
-## ID: DEV_9
-
-Category: Nonfunctional
-Title: Routes & Messages
-Priority: Should
-Estimate: 4 hours
-
-Story: As a developer, I want to improve the routes and messages to make the application more efficient.
-
-Acceptance Criteria
-1.  Improve routes
-2.  Retain message delivery
-
+Angular, and Android Studio.  
+  
+Acceptance Criterion:  
+1. Create package.  
+2. Configure PostgreSQL  
+3. ReadMe for installation.  
+  
+## ID: DEV_2  
+  
+Category: Nonfunctional  
+Title: Admin Maintenance/User API  
+Priority: M  
+Estimate: 16 hrs  
+  
+Story: As a developer, I need a RESTful API between the web application and android application.  
+  
+Acceptance Criterion:  
+1. Validate information sent.  
+2. Check and deal with SQL injection.   
+3. Failure message for validation.  
+4. Confirmation that information was received/updated.  
+5. Failure message for failed request/response.  
+  
+## ID: DEV_3  
+  
+Category: Nonfunctional  
+Title: Accounts  
+Priority: M  
+Estimate: 4 hrs  
+  
+Story: As a developer, I need user and admin level accounts to determine level of access.  
+  
+Acceptance Criterion:  
+1. Account should have username/password.  
+2. Model for user accounts.  
+  
+## ID: DEV_4  
+  
+Category: Nonfunctional  
+Title: Database  
+Priority: S  
+Estimate: 8 hrs  
+  
+Story: As a developer, I want access to a database of uniforms to manipulate.   
+  
+Acceptance Criterion:  
+1. Table for available uniforms.  
+2. Table for member/uniform pairing  
+3. Table of band members.  
+4. Model for uniforms.  
+5. Use prepared statements.  
+  
+## ID: DEV_5  
+  
+Category: Nonfunctional  
+Title: Research Android Studio  
+Priority: M  
+Estimate: 8 hrs  
+  
+Story: As a developer, I want to understand how Android Studio works so I can build an APP.  
+  
+Acceptance Criterion:  
+1. Read  
+2. Install  
+3. Build  
+  
+## ID: DEV_6  
+  
+Category: Nonfunctional  
+Title: Instrument Model  
+Priority: M  
+Estimate: 2 hrs  
+  
+Story: As a developer, I want a clear description of the instrument model so that we can determine what pieces of the uniform are required for each member.  
+  
+Acceptance Criterion:  
+1. Required uniform for instrument  
+2. Input validation  
+  
+## ID: DEV_7  
+  
+Category: Functional  
+Title: Test User Interface  
+Priority: Must  
+Estimate: 16 hours  
+  
+Story: As a developer, I want to test the user interface to ensure a positive experience.  
+  
+Acceptance Criterion  
+1. Test UI with no errors on routes  
+  
+## ID: DEV_8  
+  
+Category: Functional  
+Title: Modulearize Routes  
+Priority: Should  
+Estimate: 4 hours  
+  
+Story: As a developer, I want to modularize the routes to improve efficiency and to handle bad requests.  
+  
+Acceptance Criterion  
+1. Routes act as parameters  
+  
+## ID: DEV_9  
+  
+Category: Nonfunctional  
+Title: Routes & Messages  
+Priority: Should  
+Estimate: 4 hours  
+  
+Story: As a developer, I want to improve the routes and messages to make the application more efficient.  
+  
+Acceptance Criteria:  
+1.  Improve routes  
+2.  Retain message delivery  
+  
 ## ID: DEV_10  
   
 Category: Functional  
@@ -479,7 +478,7 @@ Estimate: 8 hours
   
 Story: As a developer, I want to validate all user input in order to prevent errors and improve security.  
   
-Acceptance Criteria  
+Acceptance Criteria:  
 1. Login  
 2. Signup  
 3. Instruments  
@@ -502,16 +501,3 @@ Acceptance Criteria:
 3. CRUD Maintenance Requests  
 4. CRUD Uniforms  
 5. CRUD Users  
-
-## ID: DEV_12
-
-Category: Nonfunctional  
-Title: Security  
-Priority: Could  
-Estimate: 1 Hour  
-
-Story: As a developer, I want to use industry standard security to prevent problems with the application.  
-
-Acceptance Criteria:  
-1. Administrator verification  
-2. Email security  
