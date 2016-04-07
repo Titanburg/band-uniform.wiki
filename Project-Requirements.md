@@ -12,7 +12,7 @@
 8. Android APP
 9. User View
 10. Build basic APP  
-11. User Interface  
+11. Duplicated USER-6  
 12. Improve User Perspective
 
 ### Administrator
@@ -182,16 +182,7 @@ Acceptance Criterion:
   
 ## ID: USE_11  
   
-Category: Nonfunctional  
-Title: User Interface  
-Priority: Must  
-Estimate: 4 hrs  
-  
-Story: As a user, I want the web application to have an intuitive user interface for my ease of use.  
-  
-Acceptance Criterion:  
-1. Should render correctly  
-2. Gives failure message if page cannot load  
+Duplicated USER-6
   
 ## ID: USER-12  
   
