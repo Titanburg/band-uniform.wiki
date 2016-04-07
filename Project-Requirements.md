@@ -192,19 +192,19 @@ Acceptance Criterion:
 
 ## ID: USER-12
 
-Category: Functional
-Title: Improve User Perspective
-Priority: Must
-Estimate: 8 hrs
-
-Story: As a user, I want to have a better experience so I want to come back and use the application again.
-
-Acceptance Criterion:
-1. Video background on login page
-2. Content Scrolling on data tables
-3. Unique landing page for user
-4. Style rest of application like login page
-
+Category: Functional  
+Title: Improve User Perspective  
+Priority: Must  
+Estimate: 8 hrs  
+  
+Story: As a user, I want to have a better experience so I want to come back and use the application again.  
+  
+Acceptance Criterion:  
+1. Video background on login page  
+2. Content Scrolling on data tables  
+3. Unique landing page for user  
+4. Style rest of application like login page  
+  
 
 -------------------------------------------------------------------------------------------------------------------
 ## ID: ADMIN_1
