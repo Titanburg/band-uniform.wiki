@@ -37,6 +37,7 @@
 7. Test User Interface
 8. Modularize Routes
 9. Routes & Messages
+10. Validation
 
 ---------------------------------------------------------------------------------------------------
 ## ID: USE_1
@@ -472,3 +473,20 @@ Story: As a developer, I want to improve the routes and messages to make the app
 Acceptance Criteria
 1.  Improve routes
 2.  Retain message delivery
+
+## ID: DEV_10
+
+Category: Functional
+Title: Validation
+Priority: Must
+Estimate: 8 hours
+
+Story: As a developer, I want to validate all user input in order to prevent errors and improve security.
+
+Acceptance Criteria
+1. Login 
+2. Signup
+3. Instruments
+4. Maintenance request
+5. Uniforms
+6. Users
