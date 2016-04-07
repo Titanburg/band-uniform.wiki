@@ -38,6 +38,7 @@
 8. Modularize Routes
 9. Routes & Messages
 10. Validation
+11. Testing
 
 ---------------------------------------------------------------------------------------------------
 ## ID: USE_1
@@ -490,3 +491,12 @@ Acceptance Criteria
 4. Maintenance request
 5. Uniforms
 6. Users
+
+## ID: DEV_11
+
+Category: Functional
+Title: Testing
+Priority: Must
+Estimate: 16 hrs
+
+Story: 
