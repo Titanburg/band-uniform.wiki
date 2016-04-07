@@ -2,7 +2,7 @@
 
 ## Define Sprint Goal (4 weeks)
 
-Our goal for this sprint is to have the most features completed on the application, the interface with the Android application functional, to demonstrate unit testing, and to improve the overall user experience throughout.
+Our goal for this sprint is to have the most number of features completed on the application before the end of the semester, make the interface with the Android application functional, to demonstrate unit testing, and to improve the overall user experience throughout the application features on both platforms.
 
 We identified the following tasks as being very important:  
 * Add a video to the login page
