@@ -137,34 +137,36 @@ Acceptance Criterion:
 1. Administrator login is verified.  
 2. Email is verified.  
 
-## ID: USE_8
-
-Category: Nonfunctional
-Title: Android APP
-Priority: M
-Estimate: 16hrs
-
-Story: As a user, I want to access the application from an android device.
-
-Acceptance Criterion: 
-1. Select an app on a phone
-2. A user logs in to a correct account
-3. Landing page
-
-## ID: USE_9
-
-Category: Functional
-Title: User View
-Priority: S
-Estimate: 2hrs
-
-Story: As a user, I want to login to my landing page on a website so I can access my account.
-
-Acceptance Criterion: 
-1. Test user credentials at login
-2. Correctly route user to a landing page
-3. Display landing page
-
+## ID: USE_8  
+  
+Category: Nonfunctional  
+Title: Android APP  
+Priority: M  
+Estimate: 16 hrs  
+  
+Story: As a user, I want to access the application from an android device.  As a user, I want to access web-app through smart phones for convenience.
+  
+Acceptance Criterion:  
+1. Select an app on a phone.  
+2. A user logs in to a correct account.  
+3. Landing page  
+4. Application should access database reliably
+5. Failure should give an appropriate message
+  
+## ID: USE_9  
+  
+Category: Functional  
+Title: User View  
+Priority: S  
+Estimate: 2 hrs  
+  
+Story: As a user, I want to login to my landing page on a website so I can access my account.  
+  
+Acceptance Criterion:   
+1. Test user credentials at login  
+2. Correctly route user to a landing page  
+3. Display landing page  
+  
 ## ID: USE_10
 
 Category: Functional
