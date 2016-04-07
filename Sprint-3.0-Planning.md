@@ -41,5 +41,7 @@ ADMIN-1 M-4 Uniform Assignment
 ADMIN-2 M-4 Admin Email Confirmation  
 ADMIN-5 m-8 Admin CRUD Uniforms
 DEV-5 M-8 Research Android Studio  
+DEV-10 M-8 Validation  
+DEV-11 M-16 Testing  
 USER-4 M-4 Uniform Request Form  
 USER-8 M-16 User Experience  
