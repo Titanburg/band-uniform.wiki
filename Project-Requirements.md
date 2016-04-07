@@ -34,8 +34,8 @@
 4. Database
 5. Research Android Studio
 6. Instrument model
-7. Test User Interface
-8. Modularize Routes
+7. Test User Interface  
+8. Modulearize Routes
 9. Routes & Messages
 10. Validation
 11. Testing  
