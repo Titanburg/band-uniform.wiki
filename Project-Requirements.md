@@ -485,7 +485,7 @@ Estimate: 8 hours
 Story: As a developer, I want to validate all user input in order to prevent errors and improve security.  
   
 Acceptance Criteria  
-1. Login 
+1. Login  
 2. Signup  
 3. Instruments  
 4. Maintenance request  
