@@ -97,45 +97,45 @@ Acceptance Criterion:
 2. Confirm form submission via email.  
 3. Ensures all necessary information is given.  
 
-## ID: USE_5
+## ID: USE_5  
+  
+Category: Functional  
+Title: Maintenance Request  
+Priority: C  
+Estimate: 4 hrs  
+  
+Story: As a user, I want to submit maintenance requests in a form accessible from both the web application and the android application for my convenience.  
+  
+Acceptance Criterion:  
+1. Should check validity of information.  
+2. Confirm form submission via email.  
+3. Ensures all necessary information is given.  
 
-Category: Functional
-Title: Maintenance Request
-Priority: C
-Estimate: 4hrs
-
-Story: As a user, I want to submit maintenance requests in a form accessible from both the web application and the android application for my convenience.
-
-Acceptance Criterion: 
-1. Should check validity of information.
-2. Confirm form submission via email.
-3. Ensures all necessary information is given.
-
-## ID: USE_6
-
-Category: Nonfunctional
-Title: Security
-Priority: S
-Estimate: 1hr
-
-Story: As a user, I want the application data to be secure, to keep information private.
-
-Acceptance Criterion: 
-1. Administrator login is verified.
-2. Email is verified.
-
-## ID: USE_7
-
-Category: Nonfunctional
-Title: User Interface
-Priority: M
-Estimate: 8hrs
-
-Story: As a user, I want both the web application and the android application to have intuitive user interfaces for my ease of use.
-
-Acceptance Criterion: 
-1. Should render correctly.
-2. Gives failure message if page cannot load.
+## ID: USE_6  
+  
+Category: Nonfunctional  
+Title: User Interface  
+Priority: M  
+Estimate: 8 hrs  
+  
+Story: As a user, I want both the web application and the android application to have intuitive user interfaces for my ease of use.  
+  
+Acceptance Criterion:  
+1. Should render correctly.  
+2. Gives failure message if page cannot load.  
+  
+## ID: USE_7  
+  
+Category: Nonfunctional  
+Title: Security  
+Priority: S  
+Estimate: 1 hr  
+  
+Story: As a user, I want the application data to be secure, to keep information private.  
+  
+Acceptance Criterion:  
+1. Administrator login is verified.  
+2. Email is verified.  
 
 ## ID: USE_8
 
