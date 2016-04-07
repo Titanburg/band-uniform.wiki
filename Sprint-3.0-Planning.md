@@ -25,7 +25,7 @@ A review of our stories shows that many of them have been completed.  We have be
 4 (people) * 4 (hours) = 16 hours per week
 16 (hours) * 4 (week sprint) = 64 hours
 
-Net Total Expected Hours = 48 hours
+Net Total Expected Hours = 64 hours
 
 ## Added to Current Sprint
 [Actors] [Priority-Time Estimate] [Story] [Assignee]  
@@ -37,3 +37,5 @@ DEV-10 M-8 Validation
 DEV-11 M-16 Testing  
 USER-4 M-4 Uniform Request Form  
 USER-8 M-16 User Experience  
+
+Current Sprint Tickets = 68 hours
