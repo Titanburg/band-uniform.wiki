@@ -44,58 +44,58 @@
 ---------------------------------------------------------------------------------------------------
 ## ID: USE_1
 
-Category: Functional
-Title: Recommendations 
-Priority: S
-Estimate: 4hrs
+Category: Functional  
+Title: Recommendations   
+Priority: S  
+Estimate: 4 hrs  
+  
+Story: As a user, I want to get a recommendation based on my size inputs to simplify assignments.  
+  
+Acceptance Criterion:  
+1. Recommend only available uniforms.  
+2. Recommendation is exact or close to size.  
+  
+## ID: USE_2  
 
-Story: As a user, I want to get a recommendation based on my size inputs.
+Category: Functional  
+Title: User Experience  
+Priority: M  
+Estimate: 16 hrs  
+  
+Story: As a user, I want to view, browse, and select band uniforms through both the android application and web application, to make use more convenient.  
+  
+Acceptance Criterion:  
+1. Android app should have the same access as web app.  
+2. Display UI for app.  
+3. Test application interface.  
+  
+## ID: USE_3  
+  
+Category: Functional  
+Title: User Email Confirmation  
+Priority: S  
+Estimate: 4 hrs  
+  
+Story: As a user I want an email to confirm submission of my sizes to know it was sent.  
+  
+Acceptance Criterion:  
+1. Failure message in application.  
+2. Gives a warning if sizes given are extreme.  
 
-Acceptance Criterion: 
-1. Recommend only available uniforms.
-2. Recommendation is exact or close to size.
-
-## ID: USE_2
-
-Category: Functional
-Title: User Experience
-Priority: M
-Estimate: 16 hrs
-
-Story: As a user, I want to view, browse, and select band uniforms through both the android application and web application, to make use more convenient.
-
-Acceptance Criterion: 
-1. Android app should have the same access as web app.
-2. Display UI for app.
-3. Test application interface.
-
-## ID: USE_3
-
-Category: Functional
-Title: User Email Confirmation
-Priority: S
-Estimate: 4hrs
-
-Story: As a user I want an email to confirm submission of my sizes to know it was sent.
-
-Acceptance Criterion: 
-1. Failure message in application.
-2. Gives a warning if sizes given are extreme.
-
-## ID:  USE_4
-
-Category: Functional
-Title: Uniform Request Form
-Priority: M
-Estimate: 4hrs
-
+## ID:  USE_4  
+  
+Category: Functional  
+Title: Uniform Request Form  
+Priority: M  
+Estimate: 4 hrs  
+  
 Story: As a user, I want to submit my sizes in a form accessible from both the web application and the android 
-application for my convenience.
-
-Acceptance Criterion: 
-1. Should check validity of information.
-2. Confirm form submission via email.
-3. Ensures all necessary information is given.
+application for my convenience.  
+  
+Acceptance Criterion:  
+1. Should check validity of information.  
+2. Confirm form submission via email.  
+3. Ensures all necessary information is given.  
 
 ## ID: USE_5
 
