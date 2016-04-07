@@ -20,7 +20,7 @@
 2. Admin Email Confirmation
 3. Reports
 4. Upload Documents
-5. Administrative Role
+5. Admin CRUD Uniforms
 6. User View
 7. Maintenance API
 8. Uniform access to uniforms
