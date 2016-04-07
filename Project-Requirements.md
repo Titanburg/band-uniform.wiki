@@ -12,6 +12,8 @@
 8. Android APP
 9. User View
 10. Build basic API
+11.
+12. Improve User Perspective
 
 ### Administrator
 1. Uniform Assignment
@@ -185,6 +187,22 @@ Story: As a user, I want the web application to have an intuitive user interface
 Acceptance Criterion:
 1. Should render correctly
 2. Gives failure message if page cannot load
+
+## ID: USER-12
+
+Category: Functional
+Title: Improve User Perspective
+Priority: Must
+Estimate: 8 hrs
+
+Story: As a user, I want to have a better experience so I want to come back and use the application again.
+
+Acceptance Criterion:
+1. Video background on login page
+2. Content Scrolling on data tables
+3. Unique landing page for user
+4. Style rest of application like login page
+
 
 -------------------------------------------------------------------------------------------------------------------
 ## ID: ADMIN_1
