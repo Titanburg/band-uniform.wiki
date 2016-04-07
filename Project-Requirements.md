@@ -201,149 +201,150 @@ Acceptance Criterion:
   
 
 -------------------------------------------------------------------------------------------------------------------
-## ID: ADMIN_1
-
-Category: Functional
-Title: Uniform Assignment
-Priority: M
-Estimate: 4hrs
-
-Story: As an administrator, I would like to assign a uniform piece, to do some things and stuff.
-
-Acceptance Criterion: 
-1.  Successfully stores pairings of members and uniforms.
-2.  Removes taken uniforms from pool.
-
-## ID: ADMIN_2
-
-Category: Functional
-Title: Admin Email Confirmation
-Priority: M
-Estimate: 4hrs
-
-Story: As an administrator, I want to send users a confirmation with the identifier assigned.
-
-Acceptance Criterion: 
-1. Send failure message if email is invalid.
-2. Notify database of confirmation.
-3. Report unassigned members.
-
-## ID: ADMIN_3
-
-Category: Functional
-Title: Reports
-Priority: S
-Estimate: 4hrs
-
-Story: As an administrator, I want to review a report of assignments to audit uniform inventory.
-
-Acceptance Criterion: 
-1. Reports should give accurate representation of uniform data.
-2. Failure to access database shows appropriate message.
-
-## ID: ADMIN_4
-
-Category: Functional
-Title: Upload Documents
-Priority: C
-Estimate: 8hrs
-
-Story: As an administrator, I want to import excel spreadsheets that I already have to save time.
-
-Acceptance Criterion: 
-1. Checks format and gives appropriate failure message if improper format is given.
-2. Confirms upload report.
-3. ReadMe with constraints.
-
-## ID: ADMIN_5
-
-Category: Functional
-Title: Administrator Role
-Priority: M
-Estimate: 8hrs
-
-Story: As an administrator, I want to update, create, add, edit, delete uniforms to make the process more efficient.
-
-Acceptance Criterion: 
-1. Make sure uniforms can be added/removed from pool.
-2. Flag for damaged uniform can be set.
-3. Be able to attach notes to uniforms.
-4. Be able to reassign pairings after assignment.
-5. Reset all pairings.
-
-## ID: ADMIN_6
-
-Category: Functional
-Title: User View
-Priority: S
-Estimate: 6hrs
-
-Story: As an admin, I want to populate the landing page so that users have things to do.
-
-Acceptance Criterion: 
-1. Determine layout for user landing page
-2. Load modules into the landing page
-3. Test connections to modules
-
-## ID: ADMIN_7
-
-Category: Functional
-Title: Maintenance API
-Priority: M
-Estimate: 8hrs
-
-Story: As an admin, I want to CRUD maintenance requests so I can handle inventory better.
-
-Acceptance Criterion: 
-1. Create request
-2. View all requests
-3. View single request
-4. Edit requests
-5. Delete requests
-6. Validate received information for create and edit
-
-## ID: ADMIN_8
-
-Category: Functional
-Title: Uniform access to uniforms
-Priority: M
-Estimate: 6hrs
-
-Story: As an admin, I want to pull uniform pieces from the database so I can perform CRUD actions.
-
-Acceptance Criterion: 
-1. Output JSON data as a string, file, hash, etc.
-2. Works with APP and website
-
-## ID: ADMIN_9
-
-Category: Functional
-Title: Seed Database
-Priority: S
-Estimate: 6hrs
-
-Story: As an admin, I want to prefill the database with a default selection of uniforms.
-
-Acceptance Criterion: 
-1. Seed hats
-2. Seed jumpsuits
-3. Seed jackets
-4. Seed initial admin
-5. Seed instruments
-
-## ID: ADMIN_10
-
-Category: Functional
-Title: Administrator user CRUD
-Priority: M
-Estimate: 4hrs
-
-Story: As an admin, I want to CRUD users so I can control who has access to the application.
-
-Acceptance Criterion: 
-1. Access controls on web
-2. Successful CRUD actions
-
+## ID: ADMIN_1  
+  
+Category: Functional  
+Title: Uniform Assignment  
+Priority: M  
+Estimate: 4 hrs  
+  
+Story: As an administrator, I would like to assign a uniform piece, to do some things and stuff.  
+  
+Acceptance Criterion:  
+1.  Successfully stores pairings of members and uniforms.  
+2.  Removes taken uniforms from pool.  
+  
+## ID: ADMIN_2  
+  
+Category: Functional  
+Title: Admin Email Confirmation  
+Priority: M  
+Estimate: 4 hrs  
+  
+Story: As an administrator, I want to send users a confirmation with the uniform identifier assigned, so I can improve efficiency.  
+  
+Acceptance Criterion:   
+1. Send failure message if email is invalid.  
+2. Notify database of confirmation.  
+3. Report unassigned members.  
+  
+## ID: ADMIN_3   
+  
+Category: Functional  
+Title: Reports  
+Priority: S  
+Estimate: 4 hrs  
+  
+Story: As an administrator, I want to review a report of assignments to audit uniform inventory.  
+  
+Acceptance Criterion:  
+1. Reports should give accurate representation of uniform data.  
+2. Failure to access database shows appropriate message.  
+  
+## ID: ADMIN_4  
+  
+Category: Functional  
+Title: Upload Documents  
+Priority: C  
+Estimate: 8 hrs  
+  
+Story: As an administrator, I want to import excel spreadsheets that I already have to save time.  
+  
+Acceptance Criterion:   
+1. Checks format and gives appropriate failure message if improper format is given.  
+2. Confirms upload report.  
+3. ReadMe with constraints.  
+  
+## ID: ADMIN_5  
+  
+Category: Functional  
+Title: Admin CRUD Uniforms  
+Priority: M  
+Estimate: 8 hrs  
+  
+Story: As an administrator, I want to update, create, add, edit, delete uniforms to make the process more efficient.  
+  
+Acceptance Criterion:  
+1. Make sure uniforms can be added/removed from pool.  
+2. Flag for damaged uniform can be set.  
+3. Be able to attach notes to uniforms.  
+4. Be able to reassign pairings after assignment.  
+5. Reset all pairings.  
+  
+## ID: ADMIN_6  
+  
+Category: Functional  
+Title: User View  
+Priority: S  
+Estimate: 6 hrs  
+  
+Story: As an admin, I want to populate the landing page so that users have things to do.  
+  
+Acceptance Criterion:  
+1. Determine layout for user landing page  
+2. Load modules into the landing page  
+3. Test connections to modules  
+  
+## ID: ADMIN_7  
+  
+Category: Functional  
+Title: Maintenance API  
+Priority: M  
+Estimate: 8 hrs  
+  
+Story: As an admin, I want to CRUD maintenance requests so I can handle inventory better.  
+  
+Acceptance Criterion:  
+1. Create request  
+2. View all requests  
+3. View single request  
+4. Edit requests  
+5. Delete requests  
+6. Validate received information for create and edit  
+  
+## ID: ADMIN_8  
+  
+Category: Functional  
+Title: Uniform access to uniforms  
+Priority: M  
+Estimate: 6 hrs  
+  
+Story: As an admin, I want to pull uniform pieces from the database so I can perform CRUD actions.  
+  
+Acceptance Criterion:  
+1. Output JSON data as a string, file, hash, etc.  
+2. Works with APP and website  
+  
+## ID: ADMIN_9  
+  
+Category: Functional  
+Title: Seed Database  
+Priority: S  
+Estimate: 6 hrs  
+  
+Story: As an admin, I want to prefill the database with a default selection of uniforms.  
+  
+Acceptance Criterion:  
+1. Seed hats  
+2. Seed jumpsuits  
+3. Seed jackets  
+4. Seed initial admin  
+5. Seed instruments  
+  
+## ID: ADMIN_10  
+  
+Category: Functional  
+Title: Administrator user CRUD  
+Priority: M  
+Estimate: 4 hrs  
+  
+Story: As an admin, I want to CRUD users so I can control who has access to the application.  
+  
+Acceptance Criterion:  
+1. Access controls on web  
+2. Successful CRUD actions  
+  
+  
 -----------------------------------------------------------------------------------------------------------------------
 ## ID: DEV_1
 
