@@ -11,7 +11,7 @@
 7. Security
 8. Android APP
 9. User View
-10. Build basic API
+10. Build basic APP  
 11. User Interface  
 12. Improve User Perspective
 
