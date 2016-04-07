@@ -1,4 +1,4 @@
-# Sprint 2.0 Plan
+# Sprint 3.0 Plan
 
 ## Define Sprint Goal (4 weeks)
 
