@@ -29,7 +29,7 @@
   
 ### Developer
 1. Development stack
-2. API
+2. Admin Maintenance API/User API
 3. Accounts
 4. Database
 5. Research Android Studio
