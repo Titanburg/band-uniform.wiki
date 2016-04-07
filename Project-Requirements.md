@@ -492,11 +492,18 @@ Acceptance Criteria
 5. Uniforms  
 6. Users  
 
-## ID: DEV_11
-
-Category: Functional
-Title: Testing
-Priority: Must
-Estimate: 16 hrs
-
-Story: 
+## ID: DEV_11  
+  
+Category: Functional  
+Title: Testing  
+Priority: Must  
+Estimate: 16 hrs  
+  
+Story: As a developer, I want to use Unit testing to ensure that the application works correctly.  
+  
+Acceptance Criteria:  
+1. Login/Signup  
+2. CRUD Instruments  
+3. CRUD Maintenance Requests  
+4. CRUD Uniforms  
+5. CRUD Users  
