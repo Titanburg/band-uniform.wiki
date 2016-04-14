@@ -26,6 +26,7 @@
 8. Uniform access to uniforms
 9. Seed database
 10. Administrator user CRUD
+11. Administrator Request Control
   
 ### Developer
 1. Development stack
