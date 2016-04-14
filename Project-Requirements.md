@@ -343,6 +343,21 @@ Acceptance Criterion:
 1. Access controls on web  
 2. Successful CRUD actions  
   
+## ID: ADMIN_11  
+  
+Category: Functional  
+Title: Administrator Request Control  
+Priority: M  
+Estimate: 4 hrs 
+
+Story: As an admin, I want to control what user accounts can user application, so there security of application is increased.  
+  
+Acceptance Criterion:  
+1. User can request account
+2. Admin can accept or decline account
+3. User notification icon on navigation link
+4. Sort non authorized users
+5. Add switch for user mode parameter 'active' in passport controller
   
 -----------------------------------------------------------------------------------------------------------------------
 ## ID: DEV_1  
