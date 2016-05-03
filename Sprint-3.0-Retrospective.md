@@ -1,6 +1,6 @@
-Stories Planned:  
-Stories Completed:      
-Sprint Success:   
+Stories Planned: 8 Stories  
+Stories Completed: 5 Stories  
+Sprint Success: 62.5%  
 
 ## What went well:
 - We have an APP (Kyle is awesome)
