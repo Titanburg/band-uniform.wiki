@@ -1,1 +1,18 @@
-X
+Stories Planned:  
+Stories Completed:      
+Sprint Success:   
+
+## What went well:
+- We have an APP (Kyle is awesome)
+- Our senior project is over
+- Validation works
+  
+## What went wrong:
+- Posting does not work
+- APP's are hard
+- Mail is hard ... okay, not even there yet
+  
+## How can we improve:
+- Not have a senior project
+- More jam sessions if we want to be more productive
+- Build in code we already know
