@@ -8,7 +8,7 @@ Sprint Success: 62.5%
 - Validation works
   
 ## What went wrong:
-- Posting does not work
+- Posting does not work (Come on Andrew)
 - APP's are hard
 - Mail is hard ... okay, not even there yet
   
